@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CS &amp; AI Basics Quiz | Devansh Vashisth</title>
+<meta name="description" content="A simple 10-question quiz on computer science and AI fundamentals.">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="wrap head"><div class="logo">Quiz<span>.</span>Lab</div><div class="by">by Devansh Vashisth</div></div></header>
+<main class="wrap">
+
+<section id="start" class="panel">
+<div class="eyebrow">B.TECH CSE · AI &amp; ML</div>
+<h1>CS &amp; AI Basics <span>Quiz</span></h1>
+<p class="lead">Test your knowledge of core computer science and machine learning concepts. 10 multiple-choice questions, instant feedback, and a score summary at the end.</p>
+<div class="facts"><div><b>10</b><small>Questions</small></div><div><b>4</b><small>Options each</small></div><div><b>~3 min</b><small>To finish</small></div></div>
+<button class="btn primary" id="startBtn">Start Quiz</button>
+</section>
+
+<section id="quiz" class="panel hidden" aria-live="polite">
+<div class="topbar"><span id="count">Question 1 of 10</span><span id="score">Score: 0</span></div>
+<div class="track"><div class="fill" id="bar"></div></div>
+<h2 id="question"></h2>
+<div id="options" class="options"></div>
+<div id="feedback" class="feedback hidden"></div>
+<button class="btn primary" id="nextBtn" disabled>Next</button>
+</section>
+
+<section id="result" class="panel hidden">
+<div class="eyebrow">QUIZ COMPLETE</div>
+<h1 id="grade"></h1>
+<div class="ring"><div><b id="final"></b><small id="pct"></small></div></div>
+<p class="lead" id="msg"></p>
+<h3 class="rev">Review</h3>
+<div id="review"></div>
+<div class="btns"><button class="btn primary" id="again">Try Again</button><a class="btn ghost" href="#" id="top">Back to Start</a></div>
+</section>
+
+</main>
+<footer>© 2026 Devansh Vashisth. Built with HTML, CSS &amp; JavaScript.</footer>
+<script src="script.js"></script>
+</body></html>
